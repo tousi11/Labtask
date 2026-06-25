@@ -1,0 +1,24 @@
+body{
+ font-family: Arial, sans-serif;
+ background-color: #f4f6f9; 
+}
+
+ table{ 
+width: 90%;
+ margin: 40px auto; 
+border-collapse: collapse;
+ background-color: white; 
+}
+
+ caption{
+ font-size: 28px;
+ color: #003366;
+ padding: 15px;
+ margin-bottom: 10px;
+ }
+
+ th{ background-color: #003366; 
+color: white;
+ padding: 12px; 
+text-align: center; 
+}
